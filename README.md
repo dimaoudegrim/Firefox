@@ -1,4 +1,5 @@
 # Firefox
+Disclaimer: I used Perplexity for summerize the titles or description in this readme.
 
 🛡️ Anti-Fingerprinting
 *	Prevents websites from identifying your browser by randomizing or blocking fingerprinting signals (canvas, screen, fonts, etc.)
